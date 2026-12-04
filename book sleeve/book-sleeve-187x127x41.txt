@@ -1,0 +1,19 @@
+Book sleeve with recessed spine
+
+Book size: 187 mm high x 127 mm wide x 41 mm thick, measured closed.
+
+Slide the closed book in page-edge first until it rests on the base.
+The broad front and back walls limit how far the covers can open.
+The book slides fully inside. Its spine faces the open long edge and sits 1 mm below the rim.
+Grip the book through the rounded thumb cutouts on both faces to slide it out.
+Carry it with the opening facing up so the book stays seated.
+
+Usable cavity: 128 mm insertion depth x 189 mm along the spine x 43 mm thick.
+Nominal clearance: 1 mm per side along the spine length and thickness.
+Outside size in printing orientation: 193.8 mm long x 47.8 mm wide x 131 mm high.
+Wall thickness: 2.4 mm. Solid base thickness: 3 mm. Thumb cutout depth: 22 mm.
+
+Print as one piece in white or black. Import the STL in millimeters.
+Place the flat base on the build plate with the opening facing up.
+The sleeve is designed for support-free printing in that orientation.
+The STL has been checked digitally. Fit depends on the book and printer.
